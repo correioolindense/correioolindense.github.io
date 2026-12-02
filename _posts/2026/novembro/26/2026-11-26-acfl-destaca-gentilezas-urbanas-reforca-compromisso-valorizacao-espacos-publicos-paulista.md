@@ -3,7 +3,7 @@ layout: post
 title: "ACFL DESTACA GENTILEZAS URBANAS E REFORÇA COMPROMISSO COM A VALORIZAÇÃO DOS ESPAÇOS PÚBLICOS EM PAULISTA"
 categories: [ Olinda, Cidades ]
 image: assets/images/2026/novembro/26/01.jpg
-date:   2026-11-26 13:02:00 -0300
+date:   2026-11-26 09:38:00 -0300
 tags: [featured]
 ---
 Mais do que gestos individuais de cordialidade, a gentileza também pode se manifestar por meio de ações que transformam a cidade e promovem o bem-estar coletivo. É com esse olhar que a ACLF Empreendimentos destaca, no Dia Mundial da Gentileza, celebrado em 13 de novembro, a importância das chamadas gentilezas urbanas: iniciativas que contribuem para a qualificação dos espaços públicos, a valorização do patrimônio urbano e a construção de cidades mais acolhedoras e integradas à vida de seus habitantes.
